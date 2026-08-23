@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="fr"><head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260821-05-d0038b4","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Canva Sans":"YAFLd8sKbwc,2","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Libre Baskerville":"YACgEUFdPdA,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YADLjI9qxTA,0","Nunito":"YACgEX8C5Gg,0","Oleo Script":"YACgEQQ14jI,0","Phantom Sans":"YAHO2E8Pb88,0","Playfair Display":"YACgEYmuCJE,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YADWjpfPmdk,0","Raleway":"YACgEVg3xZg,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Ubuntu":"YACgERDU--Q,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YADlN8CFZ8Q,0","ui-sans-serif":"YACkoN-xg4g,0"}}');</script><script src="/_sdk/50d846425a1e5082.telemetry_sdk.js" integrity="sha512-Otbex+ztlVbcEGql0rXGd/3E3ee/hqAntg6DeuUEMG6pIPbXGOSvZbFZVzknAXi1tH/itQ+ijEhOTr2aWj6CXg=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculateur d'Épargne</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Fraunces:wght@600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <style>
+        body { font-family: 'DM Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Fraunces', serif; }
+        .input-field { background: #f0f1f7; border: 1px solid #e2e4ec; border-radius: 0.5rem; padding: 0.6rem 1rem; font-size: 1rem; width: 100%; }
+        .input-field:focus { outline: none; border-color: #024526; }
+        select.input-field { appearance: auto; }
+        .btn-primary { background: #024526; color: #fff; padding: 0.75rem 1.5rem; border-radius: 0.5rem; font-weight: 600; cursor: pointer; transition: background 0.2s; }
+        .btn-primary:hover { background: #036b3a; }
+        .btn-danger { background: #dc2626; color: #fff; padding: 0.4rem 0.8rem; border-radius: 0.375rem; font-size: 0.85rem; cursor: pointer; }
+        .btn-secondary { background: #e5e7eb; color: #1f2937; padding: 0.6rem 1.2rem; border-radius: 0.5rem; font-weight: 500; cursor: pointer; }
+        .result-card { background: #032817; border-radius: 1rem; padding: 1.25rem; text-align: center; }
+        .result-card .label { color: #9ca3af; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; }
+        .result-card .value { color: #fff; font-size: 1.25rem; font-weight: 700; margin-top: 0.25rem; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+        th { background: #024526; color: #fff; padding: 0.5rem; text-align: right; }
+        th:first-child { text-align: left; }
+        td { padding: 0.5rem; border-bottom: 1px solid #e5e7eb; text-align: right; }
+        td:first-child { text-align: left; }
+        tr:nth-child(even) { background: #f9fafb; }
+    </style>
+  <script src="/_sdk/b3bf9e8ac58e6ad6.data_sdk.js" type="text/javascript" integrity="sha512-otc1u9NYq9Ms5Jt//7vmhrrqR5CLPr8Jdgs6741gqniClfLMcfmC+jK/cKuQdhLv6G0esJ/FzaMS9tv0T/vj/Q=="></script>
+  <script src="/_sdk/a27879be4562f807.resizing_sdk.js" type="text/javascript" integrity="sha512-trcxRwz+QLrzK0Dqg95xqVRryR7WtWui2YopXyzOIr3WMde3j/xCRgT63/b/EAg7klDsAOuHzoRgoryhwm8QFw=="></script>
+ </head>
+ <body data-template-id="__page-root" class="w-full" style="min-height: calc(100 * min(var(--vh,1vh),1vh)); background: rgb(255, 255, 255);">
+  <header data-template-id="hero-bg" class="canva-header relative overflow-hidden" style="background: linear-gradient(160deg, rgb(2, 69, 38), rgb(3, 40, 23));">
+   <div class="max-w-5xl mx-auto px-6 py-14 md:py-20 text-center relative z-10">
+    <h1 data-template-id="calculator-heading" class="canva-text text-3xl md:text-5xl font-bold mb-3" style="color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 32px;">Calculateur d'Épargne</h1>
+    <p data-template-id="calculator-subheading" class="canva-text text-base md:text-lg max-w-2xl mx-auto opacity-90" style="color: rgba(255, 255, 255, 0.933); font-weight: 400; font-style: normal; font-size: 18px;">Simulez la croissance de votre capital avec intérêts composés, versements périodiques et dépôts ponctuels.</p>
+   </div>
+  </header>
+  <main class="max-w-5xl mx-auto px-4 md:px-6 py-10">
+   <!-- Form Section -->
+   <section class="grid md:grid-cols-2 gap-8 mb-8">
+    <div class="space-y-5">
+     <h2 data-template-id="params-heading" class="canva-text text-xl font-bold mb-2" style="color: rgb(26, 46, 42); font-weight: 700; font-style: normal; font-size: 24px;">Paramètres de l'épargne</h2>
+     <div>
+      <label data-template-id="label-initial" class="canva-text block font-medium mb-1" for="initial-amount" style="color: rgb(26, 46, 42); font-weight: 500; font-style: normal; font-size: 16px;">Montant initial</label>
+      <div class="flex items-center gap-2"><input id="initial-amount" type="number" class="input-field" value="10000" min="0" step="100"><span class="text-gray-500 font-semibold">$ CA</span>
+      </div>
+     </div>
+     <div>
+      <label data-template-id="label-rate" class="canva-text block font-medium mb-1" for="annual-rate" style="color: rgb(26, 46, 42); font-weight: 500; font-style: normal; font-size: 16px;">Rendement annuel composé moyen</label>
+      <div class="flex items-center gap-2"><input id="annual-rate" type="number" class="input-field" value="5" min="0" max="50" step="0.1"><span class="text-gray-500 font-semibold">%</span>
+      </div>
+     </div>
+     <div class="grid grid-cols-2 gap-3">
+      <div>
+       <label data-template-id="label-start" class="canva-text block font-medium mb-1" for="start-date" style="color: rgb(26, 46, 42); font-weight: 500; font-style: normal; font-size: 16px;">Date de début</label> <input id="start-date" type="date" class="input-field" value="2026-01-01">
+      </div>
+      <div>
+       <label data-template-id="label-end" class="canva-text block font-medium mb-1" for="end-date" style="color: rgb(26, 46, 42); font-weight: 500; font-style: normal; font-size: 16px;">Date de fin</label> <input id="end-date" type="date" class="input-field" value="2036-01-01">
+      </div>
+     </div>
+     <h3 data-template-id="periodic-heading" class="canva-text font-semibold mt-4" style="color: rgb(26, 46, 42); font-weight: 600; font-style: normal; font-size: 19px;">Dépôt périodique</h3>
+     <div class="grid grid-cols-2 gap-3">
+      <div>
+       <label data-template-id="label-periodic-amount" class="canva-text block text-sm mb-1" for="periodic-amount" style="color: rgb(55, 65, 81); font-weight: 500; font-style: normal; font-size: 16px;">Montant</label>
+       <div class="flex items-center gap-2"><input id="periodic-amount" type="number" class="input-field" value="200" min="0" step="10"><span class="text-gray-500 text-sm">$ CA</span>
+       </div>
+      </div>
+      <div>
+       <label data-template-id="label-frequency" class="canva-text block text-sm mb-1" for="frequency" style="color: rgb(55, 65, 81); font-weight: 500; font-style: normal; font-size: 16px;">Fréquence</label> <select id="frequency" class="input-field"> <option value="monthly">Mensuelle</option> <option value="weekly">Hebdomadaire</option> <option value="quarterly">Trimestrielle</option> <option value="yearly">Annuelle</option> </select>
+      </div>
+     </div>
+    </div><!-- Lump-sum deposits -->
+    <div>
+     <h2 data-template-id="lumpsum-heading" class="canva-text text-xl font-bold mb-2" style="color: rgb(26, 46, 42); font-weight: 700; font-style: normal; font-size: 24px;">Dépôts forfaitaires</h2>
+     <p data-template-id="lumpsum-desc" class="canva-text text-sm text-gray-500 mb-3" style="color: rgb(107, 114, 128); font-weight: 400; font-style: normal; font-size: 16px;">Ajoutez des versements ponctuels avec leur date précise.</p>
+     <div id="lumpsum-list" class="space-y-2 mb-3">
+      <div class="flex gap-2 items-center lumpsum-row">
+       <input type="date" class="input-field flex-1" value="2028-06-01"> <input type="number" class="input-field flex-1" value="5000" min="0" step="100" placeholder="Montant $ CA"> <button type="button" class="btn-danger" onclick="removeLumpsum(this)"><i data-lucide="trash-2" style="width:14px;height:14px"></i></button>
+      </div>
+     </div><button type="button" data-template-id="add-lumpsum-btn" class="canva-button btn-secondary flex items-center gap-1" onclick="addLumpsum()" style="color: rgb(31, 41, 55);"><i data-lucide="plus" style="width:16px;height:16px"></i> <span data-template-id="add-lumpsum-label" class="canva-text" style="color: rgb(31, 41, 55); font-weight: 400; font-style: normal; font-size: 16px;">Ajouter un dépôt</span></button>
+    </div>
+   </section><!-- Action buttons -->
+   <div class="flex flex-wrap gap-3 mb-10">
+    <button type="button" data-template-id="calc-button" class="canva-button btn-primary" onclick="calculate()" style="background: rgb(2, 69, 38); color: rgb(255, 255, 255); font-weight: 600; font-style: normal; font-size: 16px;">Calculer</button> <button type="button" data-template-id="reset-button" class="canva-button btn-secondary" onclick="resetForm()" style="color: rgb(31, 41, 55); font-weight: 400; font-style: normal; font-size: 16px;">Réinitialiser</button>
+   </div><!-- Results -->
+   <section id="results-section" class="hidden">
+    <h2 data-template-id="results-heading" class="canva-text text-2xl font-bold mb-4" style="color: rgb(26, 46, 42); font-weight: 700; font-style: normal; font-size: 24px;">Résultats de la simulation</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+     <div class="result-card">
+      <div class="label">
+       Capital final
+      </div>
+      <div class="value" id="res-final">
+       —
+      </div>
+     </div>
+     <div class="result-card">
+      <div class="label">
+       Intérêts gagnés
+      </div>
+      <div class="value" id="res-interest">
+       —
+      </div>
+     </div>
+     <div class="result-card">
+      <div class="label">
+       Total versements
+      </div>
+      <div class="value" id="res-deposits">
+       —
+      </div>
+     </div>
+     <div class="result-card">
+      <div class="label">
+       Gain net
+      </div>
+      <div class="value" id="res-gain">
+       —
+      </div>
+     </div>
+    </div><!-- Chart -->
+    <div class="bg-white rounded-xl p-4 mb-8 border border-gray-200">
+     <canvas id="chart" width="800" height="300" style="width:100%;height:auto;"></canvas>
+    </div><!-- Table -->
+    <div class="overflow-x-auto rounded-xl border border-gray-200">
+     <table id="sim-table">
+      <thead>
+       <tr>
+        <th>Période</th>
+        <th>Versements cumulés</th>
+        <th>Intérêts cumulés</th>
+        <th>Capital</th>
+       </tr>
+      </thead>
+      <tbody id="sim-tbody"></tbody>
+     </table>
+    </div>
+   </section>
+  </main>
+  <script src="/_sdk/f344579cd2b2cf70.editing_sdk.js" integrity="sha512-bzdgmfJ/pl/acJqgk+LGvYwJbF03Y2d6f4oZHD96WjqTnvQUZBGVAQkTDRz+fyIMjVc+AXkpwFXqDYLeHDMLSw=="></script>
+  <script>
+const fmt = n => n.toLocaleString('fr-CA', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' $ CA';
+
+function addLumpsum() {
+    const list = document.getElementById('lumpsum-list');
+    const row = document.createElement('div');
+    row.className = 'flex gap-2 items-center lumpsum-row';
+    row.innerHTML = '<input type="date" class="input-field flex-1" value=""><input type="number" class="input-field flex-1" value="" min="0" step="100" placeholder="Montant $ CA"><button type="button" class="btn-danger" onclick="removeLumpsum(this)"><i data-lucide="trash-2" style="width:14px;height:14px"></i></button>';
+    list.appendChild(row);
+    lucide.createIcons();
+}
+
+function removeLumpsum(btn) { btn.closest('.lumpsum-row').remove(); }
+
+function resetForm() {
+    document.getElementById('initial-amount').value = 10000;
+    document.getElementById('annual-rate').value = 5;
+    document.getElementById('start-date').value = '2026-01-01';
+    document.getElementById('end-date').value = '2036-01-01';
+    document.getElementById('periodic-amount').value = 200;
+    document.getElementById('frequency').value = 'monthly';
+    document.getElementById('lumpsum-list').innerHTML = '<div class="flex gap-2 items-center lumpsum-row"><input type="date" class="input-field flex-1" value="2028-06-01"><input type="number" class="input-field flex-1" value="5000" min="0" step="100" placeholder="Montant $ CA"><button type="button" class="btn-danger" onclick="removeLumpsum(this)"><i data-lucide="trash-2" style="width:14px;height:14px"></i></button></div>';
+    document.getElementById('results-section').classList.add('hidden');
+    lucide.createIcons();
+}
+
+function calculate() {
+    const initial = parseFloat(document.getElementById('initial-amount').value) || 0;
+    const rate = (parseFloat(document.getElementById('annual-rate').value) || 0) / 100;
+    const start = new Date(document.getElementById('start-date').value);
+    const end = new Date(document.getElementById('end-date').value);
+    const periodicAmt = parseFloat(document.getElementById('periodic-amount').value) || 0;
+    const freq = document.getElementById('frequency').value;
+
+    if (end <= start) { return; }
+
+    // Collect lump-sum deposits
+    const lumpsums = [];
+    document.querySelectorAll('.lumpsum-row').forEach(row => {
+        const d = row.querySelector('input[type="date"]').value;
+        const a = parseFloat(row.querySelector('input[type="number"]').value) || 0;
+        if (d && a > 0) lumpsums.push({date: new Date(d), amount: a});
+    });
+    lumpsums.sort((a,b) => a.date - b.date);
+
+    // Simulate month by month
+    const monthlyRate = rate / 12;
+    let totalMonths = (end.getFullYear() - start.getFullYear()) * 12 + (end.getMonth() - start.getMonth());
+    if (totalMonths <= 0) return;
+
+    let capital = initial;
+    let totalDeposits = initial;
+    let totalInterest = 0;
+    const dataPoints = [{month: 0, capital, deposits: totalDeposits, interest: 0}];
+
+    // Frequency in months
+    const freqMonths = freq === 'weekly' ? 0.25 : freq === 'monthly' ? 1 : freq === 'quarterly' ? 3 : 12;
+    let freqAccum = 0;
+
+    for (let m = 1; m <= totalMonths; m++) {
+        // Interest for this month
+        const interest = capital * monthlyRate;
+        capital += interest;
+        totalInterest += interest;
+
+        // Periodic deposit
+        freqAccum += 1;
+        if (freqMonths < 1) {
+            // Weekly: ~4.33 deposits per month
+            const weeklyDeposits = periodicAmt * 4.33;
+            capital += weeklyDeposits;
+            totalDeposits += weeklyDeposits;
+        } else if (freqAccum >= freqMonths) {
+            capital += periodicAmt;
+            totalDeposits += periodicAmt;
+            freqAccum = 0;
+        }
+
+        // Lump-sum deposits due this month
+        const currentDate = new Date(start);
+        currentDate.setMonth(currentDate.getMonth() + m);
+        lumpsums.forEach(ls => {
+            const lsMonth = (ls.date.getFullYear() - start.getFullYear()) * 12 + (ls.date.getMonth() - start.getMonth());
+            if (lsMonth === m) {
+                capital += ls.amount;
+                totalDeposits += ls.amount;
+            }
+        });
+
+        dataPoints.push({month: m, capital, deposits: totalDeposits, interest: totalInterest});
+    }
+
+    const gainNet = capital - totalDeposits;
+
+    // Display results
+    document.getElementById('res-final').textContent = fmt(capital);
+    document.getElementById('res-interest').textContent = fmt(totalInterest);
+    document.getElementById('res-deposits').textContent = fmt(totalDeposits);
+    document.getElementById('res-gain').textContent = fmt(gainNet);
+    document.getElementById('results-section').classList.remove('hidden');
+
+    // Table - show yearly rows
+    const tbody = document.getElementById('sim-tbody');
+    tbody.innerHTML = '';
+    for (let i = 0; i < dataPoints.length; i++) {
+        if (i % 12 === 0 || i === dataPoints.length - 1) {
+            const p = dataPoints[i];
+            const tr = document.createElement('tr');
+            const label = i === 0 ? 'Début' : i === dataPoints.length - 1 ? 'Fin' : `Année ${Math.floor(i/12)}`;
+            tr.innerHTML = `<td>${label}</td><td>${fmt(p.deposits)}</td><td>${fmt(p.interest)}</td><td><strong>${fmt(p.capital)}</strong></td>`;
+            tbody.appendChild(tr);
+        }
+    }
+
+    // Draw chart
+    drawChart(dataPoints);
+}
+
+function drawChart(data) {
+    const canvas = document.getElementById('chart');
+    const ctx = canvas.getContext('2d');
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = canvas.clientWidth * dpr;
+    canvas.height = canvas.clientHeight * dpr;
+    ctx.scale(dpr, dpr);
+    const W = canvas.clientWidth, H = canvas.clientHeight;
+    ctx.clearRect(0, 0, W, H);
+
+    const maxVal = Math.max(...data.map(d => d.capital));
+    const padL = 70, padR = 20, padT = 20, padB = 30;
+    const chartW = W - padL - padR, chartH = H - padT - padB;
+
+    // Grid
+    ctx.strokeStyle = '#e5e7eb'; ctx.lineWidth = 0.5;
+    for (let i = 0; i <= 4; i++) {
+        const y = padT + (chartH / 4) * i;
+        ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(W - padR, y); ctx.stroke();
+        ctx.fillStyle = '#6b7280'; ctx.font = '11px DM Sans'; ctx.textAlign = 'right';
+        ctx.fillText(Math.round(maxVal * (1 - i/4)).toLocaleString('fr-CA') + ' $ CA', padL - 8, y + 4);
+    }
+
+    // Deposits area
+    ctx.beginPath();
+    ctx.moveTo(padL, padT + chartH);
+    data.forEach((d, i) => {
+        const x = padL + (i / (data.length - 1)) * chartW;
+        const y = padT + chartH - (d.deposits / maxVal) * chartH;
+        ctx.lineTo(x, y);
+    });
+    ctx.lineTo(padL + chartW, padT + chartH); ctx.closePath();
+    ctx.fillStyle = 'rgba(251,191,36,0.3)'; ctx.fill();
+
+    // Capital line
+    ctx.beginPath(); ctx.strokeStyle = '#024526'; ctx.lineWidth = 2.5;
+    data.forEach((d, i) => {
+        const x = padL + (i / (data.length - 1)) * chartW;
+        const y = padT + chartH - (d.capital / maxVal) * chartH;
+        i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+
+    // Deposits line
+    ctx.beginPath(); ctx.strokeStyle = '#fbbf24'; ctx.lineWidth = 1.5; ctx.setLineDash([4,3]);
+    data.forEach((d, i) => {
+        const x = padL + (i / (data.length - 1)) * chartW;
+        const y = padT + chartH - (d.deposits / maxVal) * chartH;
+        i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+    });
+    ctx.stroke(); ctx.setLineDash([]);
+}
+
+// Auto-calculate on load
+document.addEventListener('DOMContentLoaded', () => { lucide.createIcons(); calculate(); });
+</script>
+ 
+</body></html>
